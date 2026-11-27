@@ -3,7 +3,7 @@
 .agents/skills/mitsubishi-marketing/SKILL.md
 
 ---
-name: mitsubishi-creator
+name: sales-creator
 description: Skill untuk membuat konten digital marketing, konten media sosial, iklan, dan materi promosi Mitsubishi DIPO Siantar.
 ---
 
