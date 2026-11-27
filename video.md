@@ -46,4 +46,4 @@ Asahan, Toba, Sibolga, Tapanuli dan wilayah pemasaran terkait.
 - Jangan mengarang spesifikasi kendaraan.
 - Sesuaikan konten dengan tren lokal.
 - Utamakan engagement dan pertumbuhan followers.
-- Gambar lebih realistis dari sisi produk dan juga bisa bercerita.
+- Video lebih realistis dari sisi produk dan juga bisa bercerita.
